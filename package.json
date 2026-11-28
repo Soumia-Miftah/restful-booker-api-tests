@@ -1,0 +1,20 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Tests API Restful-Booker avec Playwright et TypeScript",
+  "main": "index.js",
+    "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report",
+    "report:screenshot": "node scripts/screenshot-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
